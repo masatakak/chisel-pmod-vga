@@ -1,0 +1,35 @@
+# Makefile for Arty A7 FPGA
+# This should be executed outside the container.
+
+VIVADO  ?= vivado
+BITFILE ?= ./fpga/arty/build/pmod-vga.bit
+
+# Build the Arty bitstream from RTL with the scripted (non-project) flow.
+fhd:
+	$(VIVADO) -mode batch -source ./fpga/arty/build.tcl
+
+vga:
+	$(VIVADO) -mode batch -source ./fpga/arty/build.tcl -tclargs -clk 25.2 -mode vga
+
+svga:
+	$(VIVADO) -mode batch -source ./fpga/arty/build.tcl -tclargs -clk 39.79 -mode svga
+
+xga:
+	$(VIVADO) -mode batch -source ./fpga/arty/build.tcl -tclargs -clk 65.0 -mode xga
+
+hd:
+	$(VIVADO) -mode batch -source ./fpga/arty/build.tcl -tclargs -clk 74.25 -mode hd
+
+
+# Synthesis only — quick check that the RTL still elaborates.
+synth:
+	$(VIVADO) -mode batch -source ./fpga/arty/build.tcl -tclargs -synth
+
+load: $(BITFILE)
+	djtgcfg prog -d Arty -i 0 -f $(BITFILE)
+
+clean:
+	rm -fr ./fpga/arty/build vivado*
+	rm -fr ./DebugErc.log
+
+.PHONY: fhd vga svga xga hd synth load clean

@@ -1,0 +1,25 @@
+{
+  "name": "chisel-dev-env",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "remoteUser": "vscode",
+  "updateRemoteUserUID": true,
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "scalameta.metals",
+        "scala-lang.scala",
+        "mshr-h.veriloghdl",
+        "surfer-project.surfer"
+      ],
+      "settings": {
+        "metals.javaHome": "/usr/lib/jvm/temurin-17-jdk-amd64"
+      }
+    }
+  },
+  "postCreateCommand": "java -version && sbt --version && scala-cli version && verilator --version && pdflatex --version | head -n 1",
+  "containerEnv": {
+    "IN_DEVCONTAINER": "true"
+  }
+}

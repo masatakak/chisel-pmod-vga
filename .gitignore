@@ -1,0 +1,9 @@
+*.log
+*.jou
+.Xil
+.bsp
+clockInfo.txt
+build
+generated
+target
+test_run_dir

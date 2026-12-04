@@ -1,0 +1,370 @@
+<svg host="65bd71144e" xmlns="http://www.w3.org/2000/svg" style="background: #FFFFFF; background-color: light-dark(#FFFFFF, #121212); color-scheme: light;" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="641px" height="461px" viewBox="0 0 641 461" id="ge-svg-HlhJARy__KuzJujmIQTn" content="&lt;mxfile&gt;&lt;diagram id=&quot;3nKttowrCJYyNvmjqmPA&quot; name=&quot;Page-1&quot;&gt;7Vrdc6M2EP9b+sDM5cEdPgwhj4mTXB7Sa6aZuU6fOjLIts6yRIX81b++EhIYhGM7xEDqucvMGe+uVrC/n9YrsZY3Wmy+MpDMfqMxxJZrxxvLu7dcNwivxf9SsFUCP/SUYMpQrETOTvCK/oVaaGvpEsUwrRhySjFHSVUYUUJgxCsywBhdV80mFFdnTcAU1gSvEcB16Z8o5jMlDd3rnfwJouksn9kJbpRmDKL5lNEl0fNhaTSIAZt/sVzvMftnuSNx7bjy70oNW4B8Dh2AdAZiui6JvAfLGzFKubpabEYQy5Dn4VTjHt/QFs/DIOGnDPDH4cPz89+jP+a/v5Bv43h6/4MM9njRopRv89BlDw+lG9vy7tYzxOFrAiKpXQuuCNmML7D45ohLDMYQv9AUcUSJkEXCMWRCsYKMI4HHs2EwppzThTAAIrJ7R9xqBadJMQFkaAEzs2xWdc8rgJf6nrVAeICb0nPp0HyFVIxmW2EyK4Huhhqr9Y4hw1yWuwl89V2vAyfHF2iCTgvfOzDEhcbjHdi4Z8emFqV7lCYYbLMlBkGjmDlBPWae21fMhsovjGvJ4FAQIYlvZYqR5MMgTVEkgpVywHhd/BGqKwIf5XmxImp4zSRgKn0dBcbXMWYQA45W1XiUwPIPYKFneKFIBO9tOB3DRUqXLIJ6VDklGY6G4RFHAoIp5DVHGTWKx27OFv/C2fLIKBHRY1ELdNEQDuxf/ZP5k5vQySSFH6TGqRzz3X45Flw4x163JOo9I/nu8DxsCex+2XJ94Wy5E8V0uwmppXx0lBgnM2zYL8PCjzKMUAL75tHT61/fRv0mnCqKgdOMDWYpZfppmQw35ydDDavPBFN4piIi6HbN5iniYnEys2vYcDnV8O52OTnOT5walVkdpz3HvXSchofzVWOcOs573vlxMosVDCf8QKmyQHEs/RbVClP41YqVwrADImg0BmbpeJ5SN6zO4pmHdaeSx/BTO/Rrmzy9ngW2T6vV5zgL9N3DKJ9cCRuOarVa23Tp9TCwA7q0eRjYnC+NS3LTUS1Ntc2XXg/2OuDLpzjYc3zHQLnpRtt01HXJ2evJXgd0afFk7wN0aXwuYzga2h3TpYVjuhpmfSJ1riIzOOKnZZzcS99Jmjg130ke9tM2Ti3sJD8VTsfWwf8Fpw9v2j45Ttc351lPhp+h3TFO/imwcLjhDbqSLDfAclyaAFJxGPyzlN1ydxHFlFnerURoOv5iZ+13dv5xlfm0J2K7M5iABcJbZfoE8QrKcqakT7M+Ral1nGRTVqhJpYZQtgC4pFsBhoD4FEUR4EsmuxoP2kUgectkrUknlRLDTIMh55ANxONHiEzrIylLZoBol66SyVAPdPmWxUVXcLkKkTgDSurs/EkzDWfC10S4zyciqsCTPM+6LkuzrCmLq/dV+BKPMp4j4U76TDmjczjQK6Vil5Eh81GEV1PCKvdaDgyMXd9X8JYvrkqPEcOIMiAL2gGfoWhOYKrvHRFR5+axM21LOB+0K91OxS7WHXRag5GInmv/ghYJZRwQDcEEU8CN+OZkFldT+fldvdNU1BeLUrFf6fQSeV9nnldvzDPelRvJ/qa1Tsbrd2SLUmbYlzgUtUYKjjzbTxDGhujo2+ViL1NtoaxlI7GZInPJd3H/kCEanwuM4s2/9uLeVA/ba7/h58MjPAWPd7WW7kFgL1J7f4zfHc3hnqbTYFgN57BK7gbBFF937dnql3PXGu89/Ac=&lt;/diagram&gt;&lt;/mxfile&gt;">
+    <style type="text/css">
+        @supports (color: light-dark(#000, #fff)) { #ge-svg-HlhJARy__KuzJujmIQTn { --ge-adaptive-bg: light-dark(#ffffff, var(--ge-dark-color, #121212)); --ge-adaptive-fg: light-dark(#000000, var(--ge-light-color, #ffffff)); } }
+    </style>
+    <defs/>
+    <rect fill="#FFFFFF" width="100%" height="100%" x="0" y="0" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));"/>
+    <g>
+        <g data-cell-id="0">
+            <g data-cell-id="1">
+                <g data-cell-id="5b8ELL_CRkOPnNbdgDjn-1">
+                    <g transform="translate(0.5,0.5)">
+                        <rect x="125" y="100" width="480" height="280" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                </g>
+                <g data-cell-id="5b8ELL_CRkOPnNbdgDjn-2">
+                    <g transform="translate(0.5,0.5)">
+                        <rect x="125" y="100" width="320" height="160" fill="#ffffff" stroke="#000000" pointer-events="all" style="fill: var(--ge-adaptive-bg, #ffffff); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 318px; height: 1px; padding-top: 180px; margin-left: 126px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                Display area
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="285" y="184" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    Display area
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="5b8ELL_CRkOPnNbdgDjn-4">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 131.37 90 L 438.63 90" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 126.12 90 L 133.12 86.5 L 131.37 90 L 133.12 93.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 443.88 90 L 436.88 93.5 L 438.63 90 L 436.88 86.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-end; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 87px; margin-left: 285px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                            <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; background-color: var(--ge-adaptive-bg, #ffffff); white-space: nowrap; ">
+                                                hDispWidth
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="285" y="87" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    hDispWidth
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="5b8ELL_CRkOPnNbdgDjn-5">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 451.37 90 L 478.63 90" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 446.12 90 L 453.12 86.5 L 451.37 90 L 453.12 93.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 483.88 90 L 476.88 93.5 L 478.63 90 L 476.88 86.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-end; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 87px; margin-left: 455px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                            <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; background-color: var(--ge-adaptive-bg, #ffffff); white-space: nowrap; ">
+                                                hFrontPorch
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="455" y="87" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    hFrontPorch
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="5b8ELL_CRkOPnNbdgDjn-6">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 490.37 90 L 558.63 90" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 485.12 90 L 492.12 86.5 L 490.37 90 L 492.12 93.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 563.88 90 L 556.88 93.5 L 558.63 90 L 556.88 86.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-end; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 87px; margin-left: 525px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                            <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; background-color: var(--ge-adaptive-bg, #ffffff); white-space: nowrap; ">
+                                                hSyncWidth
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="525" y="87" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    hSyncWidth
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="5b8ELL_CRkOPnNbdgDjn-7">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 571.37 90 L 598.63 90" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 566.12 90 L 573.12 86.5 L 571.37 90 L 573.12 93.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 603.88 90 L 596.88 93.5 L 598.63 90 L 596.88 86.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-end; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 87px; margin-left: 595px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                            <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; background-color: var(--ge-adaptive-bg, #ffffff); white-space: nowrap; ">
+                                                hBackPorch
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="595" y="87" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    hBackPorch
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="5b8ELL_CRkOPnNbdgDjn-8">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 485 41 L 125 41" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-end; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 38px; margin-left: 305px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                            <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; background-color: var(--ge-adaptive-bg, #ffffff); white-space: nowrap; ">
+                                                HSYNC
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="305" y="38" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    HSYNC
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="5b8ELL_CRkOPnNbdgDjn-9">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 485 60 L 485 40" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                </g>
+                <g data-cell-id="5b8ELL_CRkOPnNbdgDjn-10">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 565 61 L 485 61" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                </g>
+                <g data-cell-id="5b8ELL_CRkOPnNbdgDjn-11">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 565 61 L 565 41" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                </g>
+                <g data-cell-id="5b8ELL_CRkOPnNbdgDjn-12">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 605 40 L 565 40" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                </g>
+                <g data-cell-id="5b8ELL_CRkOPnNbdgDjn-13">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 40 300 L 40 100" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                </g>
+                <g data-cell-id="5b8ELL_CRkOPnNbdgDjn-14">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 112 106.37 L 112 253.63" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 112 101.12 L 115.5 108.12 L 112 106.37 L 108.5 108.12 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 112 258.88 L 108.5 251.88 L 112 253.63 L 115.5 251.88 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe flex-end; width: 1px; height: 1px; padding-top: 180px; margin-left: 110px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: right; color: #000000; background-color: #ffffff; ">
+                                            <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; background-color: var(--ge-adaptive-bg, #ffffff); white-space: nowrap; ">
+                                                vDispWidth
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="110" y="183" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="end" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    vDispWidth
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="5b8ELL_CRkOPnNbdgDjn-15">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 112 266.37 L 112 293.63" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 112 261.12 L 115.5 268.12 L 112 266.37 L 108.5 268.12 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 112 298.88 L 108.5 291.88 L 112 293.63 L 115.5 291.88 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe flex-end; width: 1px; height: 1px; padding-top: 280px; margin-left: 110px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: right; color: #000000; background-color: #ffffff; ">
+                                            <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; background-color: var(--ge-adaptive-bg, #ffffff); white-space: nowrap; ">
+                                                vFrontPorch
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="110" y="283" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="end" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    vFrontPorch
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="5b8ELL_CRkOPnNbdgDjn-16">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 111 307.37 L 111 334.63" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 111 302.12 L 114.5 309.12 L 111 307.37 L 107.5 309.12 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 111 339.88 L 107.5 332.88 L 111 334.63 L 114.5 332.88 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe flex-end; width: 1px; height: 1px; padding-top: 321px; margin-left: 109px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: right; color: #000000; background-color: #ffffff; ">
+                                            <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; background-color: var(--ge-adaptive-bg, #ffffff); white-space: nowrap; ">
+                                                vSyncWidth
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="109" y="324" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="end" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    vSyncWidth
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="5b8ELL_CRkOPnNbdgDjn-17">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 111 347.37 L 111 374.63" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 111 342.12 L 114.5 349.12 L 111 347.37 L 107.5 349.12 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 111 379.88 L 107.5 372.88 L 111 374.63 L 114.5 372.88 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe flex-end; width: 1px; height: 1px; padding-top: 361px; margin-left: 109px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: right; color: #000000; background-color: #ffffff; ">
+                                            <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; background-color: var(--ge-adaptive-bg, #ffffff); white-space: nowrap; ">
+                                                vBackPorch
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="109" y="364" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="end" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    vBackPorch
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="5b8ELL_CRkOPnNbdgDjn-18">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 40 300 L 20 300" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                </g>
+                <g data-cell-id="5b8ELL_CRkOPnNbdgDjn-22">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 40 340 L 20 340" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                </g>
+                <g data-cell-id="5b8ELL_CRkOPnNbdgDjn-23">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 20 300 L 20 340" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                </g>
+                <g data-cell-id="5b8ELL_CRkOPnNbdgDjn-24">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 39 340 L 39 380" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                </g>
+                <g data-cell-id="5b8ELL_CRkOPnNbdgDjn-25">
+                    <g>
+                        <rect x="20" y="70" width="50" height="30" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe flex-start; width: 48px; height: 1px; padding-top: 77px; margin-left: 22px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: left; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <span style="color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); font-family: Helvetica; font-size: 11px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: right; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: nowrap; background-color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;">
+                                                    VSYNC
+                                                </span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="22" y="89" fill="#000000" font-family="Helvetica" font-size="12px" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    VSYNC
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="5b8ELL_CRkOPnNbdgDjn-27">
+                    <g>
+                        <rect x="255" y="300" width="110" height="30" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 108px; height: 1px; padding-top: 315px; margin-left: 256px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                Blanking period
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="310" y="319" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    Blanking period
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="5b8ELL_CRkOPnNbdgDjn-28">
+                    <g>
+                        <rect x="0" y="0" width="640" height="460" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+    <switch>
+        <g requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"/>
+        <a transform="translate(0,-5)" xlink:href="https://www.drawio.com/doc/faq/svg-export-text-problems" target="_blank">
+            <text text-anchor="middle" font-size="10px" x="50%" y="100%">
+                Text is not SVG - cannot display
+            </text>
+        </a>
+    </switch>
+</svg>

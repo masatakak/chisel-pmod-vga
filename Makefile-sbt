@@ -1,0 +1,22 @@
+# Makefile for Chisel
+# This should be executed in the container.
+
+fhd:
+	sbt run
+
+vga:
+	sbt "runMain pmodvga.PmodVga vga"
+
+xga:
+	sbt "runMain pmodvga.PmodVga xga"
+
+test:
+	sbt test
+
+clean:
+	rm -rf test_run_dir
+	rm -rf target
+	rm -rf generated
+
+
+.PHONY: fhd vga xga test clean

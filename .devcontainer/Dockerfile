@@ -38,18 +38,4 @@ RUN curl -fsSL https://github.com/VirtusLab/scala-cli/releases/latest/download/s
         | gzip -d > /usr/local/bin/scala-cli \
     && chmod +x /usr/local/bin/scala-cli
 
-# TeX Live (pdflatex, bibtex, latexmk) for building LaTeX documents such as the Chisel book
-RUN apt-get update \
-    && apt-get install -y --no-install-recommends \
-        texlive-latex-base \
-        texlive-latex-recommended \
-        texlive-latex-extra \
-        texlive-fonts-recommended \
-        texlive-fonts-extra \
-        texlive-plain-generic \
-        texlive-humanities \
-        texlive-bibtex-extra \
-        latexmk \
-    && rm -rf /var/lib/apt/lists/*
-
 ENV JAVA_HOME=/usr/lib/jvm/temurin-17-jdk-amd64

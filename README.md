@@ -254,6 +254,5 @@ This lets you choose the display mode at build time.
 
 The following have not been checked or done yet:
 
-* Simulation with Verilator
-* Simulation at the real display sizes
+* Simulation at the real display sizes (Only VGA size test is done)
 * Comparing test results with expected values (`expect`)

@@ -18,7 +18,7 @@
       }
     }
   },
-  "postCreateCommand": "java -version && sbt --version && scala-cli version && verilator --version && pdflatex --version | head -n 1",
+  "postCreateCommand": "java -version && sbt --version && verilator --version | head -n 1",
   "containerEnv": {
     "IN_DEVCONTAINER": "true",
     "MAKEFLAGS": "VK_PCH_I_FAST= VK_PCH_I_SLOW="

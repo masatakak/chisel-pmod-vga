@@ -33,9 +33,4 @@ RUN curl -fsSL "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x2EE0EA64
     && apt-get install -y --no-install-recommends sbt \
     && rm -rf /var/lib/apt/lists/*
 
-# scala-cli (handy for running single-file Chisel samples without an sbt project)
-RUN curl -fsSL https://github.com/VirtusLab/scala-cli/releases/latest/download/scala-cli-x86_64-pc-linux.gz \
-        | gzip -d > /usr/local/bin/scala-cli \
-    && chmod +x /usr/local/bin/scala-cli
-
 ENV JAVA_HOME=/usr/lib/jvm/temurin-17-jdk-amd64

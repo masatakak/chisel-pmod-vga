@@ -52,7 +52,6 @@ class PmodVgaTest extends AnyFlatSpec with ChiselScalatestTester {
               val r = dut.io.red.peek().litValue.toInt << 4
               val g = dut.io.green.peek().litValue.toInt << 4
               val b = dut.io.blue.peek().litValue.toInt << 4
-              //img(y)(x) = (r, g, b)
               w.println(s"$r $g $b")
             }
 
